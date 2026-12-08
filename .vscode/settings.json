@@ -1,7 +1,29 @@
 {
-    "java.project.sourcePaths": ["src"],
+    "java.project.sourcePaths": [
+        "src"
+    ],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
         "lib/**/*.jar"
-    ]
+    ],
+    "latex-workshop.latex.tools": [
+        {
+            "name": "jcss-tectonic",
+            "command": "bash",
+            "args": [
+                "%DIR%/build.sh"
+            ]
+        }
+    ],
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "JCSS revision (Tectonic)",
+            "tools": [
+                "jcss-tectonic"
+            ]
+        }
+    ],
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.view.pdf.viewer": "tab"
 }
